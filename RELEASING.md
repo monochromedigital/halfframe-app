@@ -1,6 +1,6 @@
 # Releasing Image Resizer
 
-The Swift source is hosted in [`monochromedigital/image-resizer-app`](https://github.com/monochromedigital/image-resizer-app). Public binaries and checksums are published to [`monochromedigital/image-resizer-releases`](https://github.com/monochromedigital/image-resizer-releases).
+The Swift source is hosted in [`monochromedigital/halfframe-app`](https://github.com/monochromedigital/halfframe-app). Public binaries and checksums are published to [`monochromedigital/halfframe-releases`](https://github.com/monochromedigital/halfframe-releases).
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ Every push to the source repository's `main` branch runs `.github/workflows/rele
 
 The workflow requires two repository secrets:
 
-- `RELEASE_REPO_TOKEN`: a GitHub token allowed to write releases and contents in `monochromedigital/image-resizer-releases`.
+- `RELEASE_REPO_TOKEN`: a GitHub token allowed to write releases and contents in `monochromedigital/halfframe-releases`.
 - `SPARKLE_PRIVATE_KEY`: the exported Sparkle private key. GitHub masks this value in logs.
 
 Releases are serialized. If publishing fails before the appcast is updated, the incomplete public release is removed automatically. A push that only changes documentation still creates a new patch release.

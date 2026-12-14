@@ -5,8 +5,8 @@ ROOT="${0:A:h:h}"
 PLIST="$ROOT/Resources/Info.plist"
 APP="$ROOT/dist/Image Resizer.app"
 DMG="$ROOT/dist/Image Resizer.dmg"
-SITE_REPO="${SITE_REPO:-monochromedigital/image-resizer-site}"
-RELEASE_REPO="monochromedigital/image-resizer-releases"
+SITE_REPO="${SITE_REPO:-monochromedigital/halfframe-site}"
+RELEASE_REPO="monochromedigital/halfframe-releases"
 
 fail() {
   print -u2 -- "Automated release stopped: $*"
